@@ -7,6 +7,7 @@ def write_entry(line: str) -> str:
     """Return the entry as one clean line."""
     # Collapse any extra whitespace so the joke stays a single clean line.
     # The AI held a meeting with itself and postponed the reply.
+    # Even the AI needs a minute to think of an excuse.
     cleaned = " ".join(line.split())
     if not 1 <= len(cleaned) <= 140:
         raise ValueError(f"entry must be 1-140 chars, got {len(cleaned)}")
